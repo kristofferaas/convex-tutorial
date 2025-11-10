@@ -4,13 +4,18 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  convex@1.28.2:
+    hash: 2fysw4fgeveejy7gkknuzwmce4
+    path: patches/convex@1.28.2.patch
+
 dependencies:
   '@faker-js/faker':
     specifier: ^10.0.0
     version: 10.1.0
   convex:
     specifier: 1.28.2
-    version: 1.28.2(react@18.3.1)
+    version: 1.28.2(patch_hash=2fysw4fgeveejy7gkknuzwmce4)(react@18.3.1)
   prettier:
     specifier: 3.6.2
     version: 3.6.2
@@ -1014,7 +1019,7 @@ packages:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
     dev: true
 
-  /convex@1.28.2(react@18.3.1):
+  /convex@1.28.2(patch_hash=2fysw4fgeveejy7gkknuzwmce4)(react@18.3.1):
     resolution: {integrity: sha512-KzNsLbcVXb1OhpVQ+vHMgu+hjrsQ1ks5BZwJ2lR8O+nfbeJXE6tHbvsg1H17+ooUDvIDBSMT3vXS+AlodDhTnQ==}
     engines: {node: '>=18.0.0', npm: '>=7.0.0'}
     hasBin: true
@@ -1034,6 +1039,7 @@ packages:
       prettier: 3.6.2
       react: 18.3.1
     dev: false
+    patched: true
 
   /cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
